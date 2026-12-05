@@ -192,4 +192,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*The Forest · Updated 2026-12-04 · Shared under the MIT License*
+*The Forest · Updated 2026-12-05 · Shared under the MIT License*
