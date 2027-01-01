@@ -192,6 +192,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*The Forest · Updated 2026-12-31 · Shared under the MIT License*
+*The Forest · Updated 2027-01-01 · Shared under the MIT License*
 
-<!-- rev 2026-12-31 -->
+<!-- rev 2027-01-01 -->
